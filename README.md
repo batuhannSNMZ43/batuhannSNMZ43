@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6e40c9,100:00b4d8&height=200&section=header&text=Batuhan%20Sönmez&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=AI%20%7C%20Computer%20Vision%20%7C%20Systems&descAlignY=58&descColor=d0d0ff" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6e40c9,100:00b4d8&height=200&section=header&text=Batuhan%20Sönmez&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=AI%20Engineer%20%7C%20Computer%20Vision%20%7C%20Systems&descAlignY=58&descColor=d0d0ff" width="100%"/>
 
 </div>
 
@@ -16,80 +16,80 @@
 
 ---
 
-## 👨‍💻 Hakkımda
+## 👨‍💻 About Me
 
 ```python
 class Batuhan:
-    ad        = "Batuhan Sönmez"
-    rol       = "Öğrenci · AI & Computer Vision Geliştiricisi"
-    ilgi      = ["Yapay Zeka", "Görüntü İşleme", "Derin Öğrenme", "Sistem Programlama"]
-    gundem    = "YOLO tabanlı nesne tespiti ve OS düzeyinde optimizasyon"
-    hedef     = "Açık kaynak projelere katkı yapmak & iş deneyimi kazanmak"
+    name      = "Batuhan Sönmez"
+    role      = "AI Engineer · Computer Vision Developer"
+    interests = ["Artificial Intelligence", "Computer Vision", "Deep Learning", "Systems Programming"]
+    current   = "YOLO-based object detection & OS-level optimization"
+    goal      = "Contributing to open source & solving real-world problems"
     os        = ["Ubuntu", "Windows"]
 ```
 
 ---
 
-## 🧠 Uzmanlık Alanları
+## 🧠 Areas of Expertise
 
 <table>
 <tr>
 <td align="center" width="200">
-<b>🤖 Yapay Zeka & ML</b><br/>
-Makine öğrenmesi modelleri,<br/>sınıflandırma, regresyon
+<b>🤖 AI & Machine Learning</b><br/>
+ML models,<br/>classification & regression
 </td>
 <td align="center" width="200">
-<b>👁️ Görüntü İşleme</b><br/>
-OpenCV, YOLO ile<br/>nesne tespiti & segmentasyon
+<b>👁️ Computer Vision</b><br/>
+Object detection &<br/>segmentation with OpenCV & YOLO
 </td>
 <td align="center" width="200">
-<b>🧬 Derin Öğrenme</b><br/>
-CNN mimarileri,<br/>TensorFlow & PyTorch
+<b>🧬 Deep Learning</b><br/>
+CNN architectures,<br/>TensorFlow & PyTorch
 </td>
 <td align="center" width="200">
-<b>⚙️ Sistem Programlama</b><br/>
-OS düzeyi kodlar,<br/>Linux araçları
+<b>⚙️ Systems Programming</b><br/>
+OS-level code &<br/>Linux tooling
 </td>
 </tr>
 </table>
 
 ---
 
-## 🛠️ Teknoloji Yığını
+## 🛠️ Tech Stack
 
-**Diller**
+**Languages**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 
-**Yapay Zeka & Görüntü İşleme**
+**AI & Computer Vision**
 
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![YOLO](https://img.shields.io/badge/YOLOv8-Ultralytics-00BFFF?style=flat-square&logo=github&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+[![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)](https://www.tensorflow.org/)
+[![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)](https://pytorch.org/)
+[![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)](https://keras.io/)
+[![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)](https://opencv.org/)
+[![Ultralytics YOLO](https://img.shields.io/badge/Ultralytics%20YOLO-00BFFF?style=flat-square&logo=github&logoColor=white)](https://docs.ultralytics.com/)
+[![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)](https://scikit-learn.org/)
 
-**Veri & Görselleştirme**
+**Data & Visualization**
 
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=flat-square&logo=python&logoColor=white)
-![Pillow](https://img.shields.io/badge/Pillow-3776AB?style=flat-square&logo=python&logoColor=white)
-![Pygame](https://img.shields.io/badge/Pygame-000000?style=flat-square&logo=python&logoColor=white)
+[![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)](https://numpy.org/)
+[![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)](https://pandas.pydata.org/)
+[![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=flat-square&logo=python&logoColor=white)](https://matplotlib.org/)
+[![Pillow](https://img.shields.io/badge/Pillow-3776AB?style=flat-square&logo=python&logoColor=white)](https://pillow.readthedocs.io/)
+[![Pygame](https://img.shields.io/badge/Pygame-000000?style=flat-square&logo=python&logoColor=white)](https://www.pygame.org/)
 
-**Ortam & Araçlar**
+**Environment & Tools**
 
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
-![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+[![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)](https://code.visualstudio.com/)
+[![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white)](https://colab.research.google.com/)
+[![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)](https://www.kernel.org/)
+[![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)](https://ubuntu.com/)
+[![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)](https://git-scm.com/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/)
 
 ---
 
-## 📊 GitHub İstatistikleri
+## 📊 GitHub Stats
 
 <div align="center">
 
@@ -107,13 +107,13 @@ OS düzeyi kodlar,<br/>Linux araçları
 
 ---
 
-## 🤝 İletişim & İş Birliği
+## 🤝 Let's Connect
 
-Açık kaynak projelere katkı yapmaktan ve yeni insanlarla tanışmaktan mutluluk duyarım. Bir projen varsa veya iş birliği yapmak istiyorsan ulaşabilirsin:
+I enjoy contributing to open source and collaborating with people who share the same passion. Feel free to reach out if you have a project in mind or just want to connect!
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-ile%20bağlan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/batuhan-s%C3%B6nmez-a99a03255/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/batuhan-s%C3%B6nmez-a99a03255/)
 
 </div>
 
